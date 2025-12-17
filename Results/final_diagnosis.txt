@@ -1,10 +1,9 @@
 ### Final Diagnosis:
 
-- Panic disorder with hyperventilation/dysfunctional breathing
-  - Reason: Abrupt 10–20 minute episodes of palpitations, chest tightness, dyspnea, diaphoresis, and “impending doom” with a normal cardiac workup; history of anxiety; pulmonology notes panic-related hyperventilation/dysfunctional breathing.
+Here are 3 possible health issues for Maria Silva, based on the multidisciplinary review:
 
-- Intermittent cardiac arrhythmia (paroxysmal SVT or symptomatic ectopy; brief AF less likely but possible)
-  - Reason: Palpitations/skipped beats with occasional PVCs documented; a 24-hour Holter can miss brief paroxysms; cardiology recommends extended ambulatory monitoring and consumer ECG capture; symptoms may be provoked by stress/caffeine or posture (IST/POTS also considered).
+*   **Polycystic Ovary Syndrome (PCOS):** This is the most prominent issue identified across all reports. The Cardiologist and Psychologist both explicitly state that the patient's primary symptoms (irregular menstrual cycles, acne, hirsutism) are indicative of PCOS. The Pulmonologist also acknowledges that these symptoms are not respiratory in nature, further supporting PCOS as the central diagnosis.
 
-- GERD with esophageal spasm and reflux-related laryngeal/bronchospasm
-  - Reason: GERD/esophageal spasm can mimic angina and trigger chest tightness/dyspnea; pulmonology notes reflux-induced laryngospasm/bronchospasm; plans include optimized PPI timing, possible BID trial, alginate, and ENT evaluation for laryngopharyngeal reflux/inducible laryngeal obstruction.
+*   **Increased Cardiovascular Risk Factors associated with PCOS:** While the Cardiologist found no *current* overt cardiac issues, the report emphasizes that PCOS is associated with increased long-term cardiovascular risk. The recommendations for lipid profiling and HbA1c highlight the need to proactively assess for dyslipidemia and insulin resistance, which are common comorbidities of PCOS and can predispose to future cardiac problems.
+
+*   **Psychological distress related to PCOS (Anxiety, Depression, Low Self-Esteem):** The Psychologist's report strongly indicates that Maria is likely experiencing psychological challenges as a consequence of her PCOS symptoms. The physical manifestations of the condition are contributing to self-consciousness, body image issues, and potentially leading to anxiety and depressive symptoms. The recommendation for psychological assessment and counseling directly addresses this potential issue.

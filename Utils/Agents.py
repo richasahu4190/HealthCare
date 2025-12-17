@@ -1,5 +1,5 @@
 from langchain_core.prompts import PromptTemplate
-from langchain_openai import ChatOpenAI
+from langchain_google_genai import ChatGoogleGenerativeAI
 
 class Agent:
     def __init__(self, medical_report=None, role=None, extra_info=None):
@@ -9,7 +9,7 @@ class Agent:
         # Initialize the prompt based on role and other info
         self.prompt_template = self.create_prompt_template()
         # Initialize the model
-        self.model = ChatOpenAI(temperature=0, model="gpt-5")
+        self.model =  ChatGoogleGenerativeAI(temperature=0, model="gemini-2.5-flash-lite")
 
     def create_prompt_template(self):
         if self.role == "MultidisciplinaryTeam":
